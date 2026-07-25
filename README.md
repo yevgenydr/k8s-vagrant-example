@@ -1,14 +1,14 @@
-# Kubernetes HA 3-Node Cluster — Vagrant
+# Kubernetes 3-Node Cluster - Vagrant
 
 A local Kubernetes cluster with **1 Control Plane + 2 Workers** running on VirtualBox via Vagrant.
 
 ## Cluster Layout
  
-| VM name       | Role          | IP              | RAM   | CPUs |
-|---------------|---------------|-----------------|-------|------|
-| k8s-master-1  | Control Plane | 192.168.56.10   | 2 GB  | 2    |
-| k8s-worker-1  | Worker        | 192.168.56.11   | 2 GB  | 2    |
-| k8s-worker-2  | Worker        | 192.168.56.12   | 2 GB  | 2    |
+| VM name    | Role          | IP              | RAM   | CPUs |
+|------------|---------------|-----------------|-------|------|
+| master-1   | Control Plane | 192.168.56.10   | 2 GB  | 2    |
+| worker-1   | Worker        | 192.168.56.11   | 2 GB  | 2    |
+| worker-2   | Worker        | 192.168.56.12   | 2 GB  | 2    |
  
 **Software versions:** Ubuntu 22.04 · Kubernetes 1.29 · containerd · Flannel CNI
 
